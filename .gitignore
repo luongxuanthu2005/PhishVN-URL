@@ -1,0 +1,16 @@
+# Môi trường ảo & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Dữ liệu thô / file nặng (chỉnh lại nếu muốn giữ file csv nhỏ)
+data/
+*.csv
+*.zip
+*.tar.gz
+
+# File hệ thống
+.DS_Store
+Thumbs.db
