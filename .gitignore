@@ -11,6 +11,15 @@ data/
 *.zip
 *.tar.gz
 
+# Model & file trọng số nặng
+models/
+*.joblib
+*.pkl
+*.h5
+*.pt
+*.pth
+*.onnx
+
 # File hệ thống
 .DS_Store
 Thumbs.db
